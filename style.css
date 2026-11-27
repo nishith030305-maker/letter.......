@@ -1,0 +1,80 @@
+* { box-sizing: border-box; }
+:root {
+  --paper: #fbf7f3;
+  --blush: #f3e4e1;
+  --rose: #a66e72;
+  --deep: #5d4144;
+  --muted: #947b79;
+  --line: #e8d8d3;
+}
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--deep);
+  font-family: "DM Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.top-line { height: 5px; background: linear-gradient(90deg, #d9b8b2, #b77f83, #e8d1ca); }
+.site-header {
+  width: min(1080px, calc(100% - 44px));
+  margin: auto; height: 76px; display: flex; align-items: center;
+  justify-content: space-between; border-bottom: 1px solid var(--line);
+}
+.brand { color: var(--deep); text-decoration: none; font-family: "Playfair Display", serif; font-size: 19px; }
+.brand span, footer span { color: var(--rose); }
+nav { display: flex; gap: 28px; }
+nav a, .text-link, .back-link { color: var(--muted); text-decoration: none; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+nav a:hover, .text-link:hover, .back-link:hover { color: var(--rose); }
+.hero {
+  min-height: 650px; padding: 110px 24px 70px; text-align: center;
+  display: flex; align-items: center; flex-direction: column; justify-content: center;
+  background: radial-gradient(ellipse at 50% 42%, #fffaf7 0%, var(--paper) 65%);
+  position: relative; overflow: hidden;
+}
+.hero-flower { color: #c99b99; font-size: 38px; margin-bottom: 28px; opacity: .85; }
+.eyebrow { color: var(--rose); font-size: 10px; letter-spacing: .25em; font-weight: 600; }
+h1, h2 { font-family: "Playfair Display", serif; font-weight: 400; }
+h1 { font-size: clamp(58px, 10vw, 108px); line-height: .98; margin: 24px 0; letter-spacing: -.045em; }
+h1 em, h2 em { color: var(--rose); font-weight: 400; }
+.hero-subtitle { color: var(--muted); font-family: "Playfair Display", serif; font-style: italic; font-size: 19px; margin: 8px 0 42px; }
+.text-link span { display: inline-block; margin-left: 8px; font-size: 16px; }
+.nickname-line { max-width: 520px; margin: -20px auto 35px; color: #a77c7c; font-family: "Playfair Display", serif; font-style: italic; font-size: 14px; line-height: 2; letter-spacing: .025em; }\n.nickname-line span { color: #c99b99; padding: 0 5px; }\n.nickname-note { margin: 36px auto 0; color: #a77c7c; font-family: "Playfair Display", serif; font-size: 17px; font-style: italic; }\n.nickname-footer { margin-top: 28px; color: #ad8583; font-family: "Playfair Display", serif; font-style: italic; font-size: 14px; letter-spacing: .04em; position: relative; }\n.hero-bottom { position: absolute; bottom: 32px; color: #bd8c8d; font-size: 20px; }
+.section-wrap { width: min(780px, calc(100% - 40px)); margin: auto; }
+.intro { text-align: center; padding: 105px 10px 80px; }
+h2 { font-size: clamp(36px, 6vw, 57px); line-height: 1.12; margin: 18px 0 24px; letter-spacing: -.025em; }
+.intro-copy { max-width: 510px; margin: auto; color: var(--muted); line-height: 1.9; font-size: 15px; }
+.fine-rule { width: 120px; margin: 48px auto 0; border-top: 1px solid var(--line); position: relative; }
+.fine-rule span { position: relative; top: -12px; background: var(--paper); color: var(--rose); padding: 0 12px; }
+.letter-section { padding: 10px 0 110px; }
+.letter-card {
+  background: #fffdfa; border: 1px solid var(--line); padding: clamp(26px, 6vw, 62px);
+  box-shadow: 0 18px 55px rgba(102, 65, 65, .055); position: relative;
+}
+.letter-card:before { content: ""; position: absolute; inset: 9px; border: 1px solid #f0e5e0; pointer-events: none; }
+.letter-top { display: flex; justify-content: space-between; color: #b08a86; font-size: 9px; letter-spacing: .22em; position: relative; }
+.letter-heart { font-size: 20px; line-height: 10px; color: var(--rose); }
+.letter-card h2 { font-size: clamp(34px, 5vw, 47px); margin: 38px 0 28px; position: relative; }
+.letter-body {
+  color: #70585a; font-size: 14px; line-height: 2.05; white-space: pre-wrap;
+  overflow-wrap: anywhere; position: relative; font-family: "DM Sans", sans-serif;
+}
+.letter-signoff { color: var(--rose); font-family: "Playfair Display", serif; font-style: italic; font-size: 21px; margin-top: 34px; position: relative; }
+.closing { text-align: center; padding: 25px 10px 115px; }
+.closing-mark { color: #c99b99; font-size: 30px; }
+.closing h2 { font-size: clamp(34px, 5vw, 49px); }
+.closing p { color: var(--muted); font-size: 14px; line-height: 1.8; max-width: 430px; margin: 0 auto 32px; }
+.back-link { display: inline-block; }
+footer { text-align: center; padding: 24px; border-top: 1px solid var(--line); color: #a58c89; font-size: 9px; letter-spacing: .22em; }
+@media (max-width: 600px) {
+  .site-header { height: 66px; width: calc(100% - 32px); }
+  .brand { font-size: 17px; }
+  nav { gap: 15px; }
+  nav a { font-size: 10px; }
+  .hero { min-height: 570px; padding-top: 85px; }
+  .hero-subtitle { font-size: 17px; }\n  .nickname-line { max-width: 320px; font-size: 13px; margin-top: -17px; }\n  .nickname-note { font-size: 15px; line-height: 1.7; }
+  .intro { padding: 82px 4px 62px; }
+  .letter-section { padding-bottom: 80px; }
+  .letter-body { font-size: 13px; line-height: 1.95; }
+  .closing { padding-bottom: 85px; }
+}
